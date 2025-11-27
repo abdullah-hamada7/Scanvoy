@@ -1,0 +1,20 @@
+{
+  "start_time": "2025-11-24T19:03:03+02:00",
+  "end_time": "2025-11-24T19:03:03+02:00",
+  "duration_seconds": 0.000157231,
+  "results": [
+    {
+      "ip": "192.168.1.1",
+      "host": "192.168.1.1",
+      "status": "up",
+      "ports": []
+    }
+  ],
+  "summary": {
+    "total_hosts": 1,
+    "total_ports_scanned": 0,
+    "open_ports": 0,
+    "closed_ports": 0,
+    "filtered_ports": 0
+  }
+}

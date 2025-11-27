@@ -1,0 +1,27 @@
+# Binaries
+scanovy
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test outputs
+test_output.json
+*.txt
+results/
+
+# Go build artifacts
+*.test
+*.prof
+*.out
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
